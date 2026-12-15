@@ -8,11 +8,12 @@ simulator builds the component a design draws (`Registry.build`) and
 the component holds only its own level's logic, with no branching on
 the level inside it.
 
-Each component is a class with a `from_grid` constructor that reads
-its structure from a simulation's design-time values and samples its
-parameters from the grid's distributions, and the registry holds those
-constructors. `Registry.build` passes the values and any context
-shared with the simulation's other components on to the level's.
+Each level has a builder, a component class's `from_grid` or a
+function (as the `bursts` levels), that reads its structure from a
+simulation's design-time values and samples its parameters from the
+grid's distributions, and the registry holds those builders.
+`Registry.build` passes the values and any context shared with the
+simulation's other components on to the level's.
 
 The fitted models do not import this module, so it is in none of their
 fit keys.
