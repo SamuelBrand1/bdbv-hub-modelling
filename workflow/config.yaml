@@ -25,12 +25,10 @@ endpoints:
 # monitored, and scored only for the final model. A round's number sets
 # its seeds and its release `sims-r<N>`, so a round is never simulated
 # twice (flowlib.grids): the grid validates on round 69, trains on 70 to
-# 73 and 75 to 80 and tests on 74. Rounds 57 to 68 were the simulator's
-# version 1 (every value drawn with numpy); these are version 2
-# (continuous parameters sampled in the model,
-# nowcastrenewal.simulation.outbreak.SIMULATOR_VERSION).
+# 73 and 75 to 80 and tests on 74. Its rounds are the simulator's
+# version 2 (nowcastrenewal.simulation.outbreak.SIMULATOR_VERSION).
 grid_rounds:
-  # Ten rounds of 800 for 8,000 simulations, not the test round (62).
+  # Ten rounds of 800 for 8,000 simulations, not the test round (74).
   rounds: [70, 71, 72, 73, 75, 76, 77, 78, 79, 80]
   validation_round: 69
   test_round: 74
