@@ -69,12 +69,10 @@ of. Their lengths run from about 12 to 55 days, so this leaves at most 4
 lengths and pads a pmf by at most 15 zero lags."""
 
 SIMULATOR_VERSION = 2
-"""The simulator's version: which simulations a seed gives. Version 1 drew
-every value with numpy before the model; version 2 samples continuous
-parameters as numpyro sites inside it. A change that changes any seed's
-simulation raises it (and retires the grid's rounds); a refactor keeps
-it, and `test_simulator_reference` checks such a refactor's output is
-unchanged."""
+"""The simulator's version: which simulations a seed gives. A change that
+changes any seed's simulation raises it (and retires the grid's rounds);
+a refactor keeps it, and `test_simulator_reference` checks such a
+refactor's output is unchanged."""
 
 MODEL_PARTS: ModelParts = LATENT | REPORTING
 """The outbreak's parts, by slot: the latent side's (`LATENT`) and the

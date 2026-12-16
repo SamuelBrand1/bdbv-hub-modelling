@@ -26,7 +26,6 @@ def test_the_grid_has_rounds_69_to_80():
 
 
 def test_earlier_versions_rounds_are_retired():
-    # Rounds 57 to 68 were the simulator's version 1.
     assert (RETIRED["first"], RETIRED["last"]) == (9, 68)
     for r in (9, 20, 33, 44, 45, 56, 57, 62, 68):
         assert grids.owner(r, TABLE, RETIRED) == grids.RETIRED
